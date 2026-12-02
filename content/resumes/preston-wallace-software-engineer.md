@@ -21,7 +21,7 @@ description: Building AI-powered systems and scalable platforms from 0→1 to pr
 
 ## EXPERIENCE
 
-### Senior Full-Stack Software Engineer (TypeScript/React) - _MNTN_ (Full-Time, Remote) | Jul 2021 - Present
+### Senior Full-Stack Software Engineer (TypeScript/React) - _MNTN_ (Full-Time, Remote) | Jul 2021 - Oct 2026
 
 - **Nova agent:** Built LangChain API tools with scoped access and human approval for writes.
 

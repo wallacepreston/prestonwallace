@@ -1,10 +1,10 @@
 ---
 title: "Teaching AI Judgment: Lessons from Dr. Justin Rose"
 description: How educator Justin Rose designs assignments that help students question AI output and practice independent judgment.
-publishedAt: 2026-11-30
+publishedAt: 2026-11-23
 image: /images/blog/teaching-ai-judgment-justin-rose.png
 imageAlt: LinkedIn portrait of educator Dr. Justin Rose.
-status: draft
+status: published
 ---
 
 A student can produce a polished answer with AI without understanding the subject. The assignment may look complete, but the learning that should have happened along the way is harder to see.
